@@ -109,7 +109,9 @@ export function loadProducts(fun){
 
     });
     console.log('load products');
-    fun();
+    if (typeof fun === 'function') {
+      fun();
+    }
   });
 
 
